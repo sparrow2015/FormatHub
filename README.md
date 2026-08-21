@@ -1,2 +1,2 @@
 # FormatHub
-Supports document, image, and video format conversion.
+Supports document, image, video and audio format conversion.
